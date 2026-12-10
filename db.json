@@ -1,0 +1,22 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Getting Started with React & REST APIs",
+      "author": "Suraj Panja",
+      "content": "React makes building interactive user interfaces effortless. When combined with Axios and a REST API, you can perform full CRUD operations—Create, Read, Update, and Delete—with clean state management and responsive error handling.",
+      "imageUrl": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=900&q=80",
+      "videoUrl": "",
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": "2",
+      "title": "Modern CSS Animations for Web Apps",
+      "author": "Suraj Panja",
+      "content": "Subtle animations like fade-in cards, smooth hover lifts, and clean modal transitions make any web application feel fast, polished, and professional without hurting performance.",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=Ke90Tje7VS0",
+      "createdAt": "2026-12-09"
+    }
+  ]
+}
